@@ -1,0 +1,103 @@
+{
+  "categories": [
+    {
+      "title": "Claude Code CLI — 键盘快捷键",
+      "items": [
+        {"keys": "Shift+Tab", "desc": "循环切换权限模式 (default → acceptEdits → plan)"},
+        {"keys": "Esc", "desc": "中断 Claude 当前响应"},
+        {"keys": "Esc Esc", "desc": "打开回退/检查点菜单"},
+        {"keys": "Ctrl+C", "desc": "取消当前输入;空输入时退出"},
+        {"keys": "Ctrl+D", "desc": "退出会话"},
+        {"keys": "Ctrl+R", "desc": "反向搜索提示历史"},
+        {"keys": "Ctrl+O", "desc": "切换到完整记录视图"},
+        {"keys": "Ctrl+L", "desc": "清屏"},
+        {"keys": "Ctrl+G", "desc": "在外部编辑器中打开当前输入"},
+        {"keys": "Ctrl+F", "desc": "终止后台 agents(3 秒内再按一次确认)"},
+        {"keys": "Ctrl+J", "desc": "插入换行"},
+        {"keys": "Shift+Enter", "desc": "多行输入换行"},
+        {"keys": "\\+Enter", "desc": "行尾键入 \\ 后回车换行"},
+        {"keys": "Alt+T", "desc": "切换 Extended Thinking 模式"},
+        {"keys": "Alt+P", "desc": "打开模型选择器"},
+        {"keys": "↑ / ↓", "desc": "浏览历史提示"},
+        {"keys": "?", "desc": "显示当前环境的快捷键列表"}
+      ]
+    },
+    {
+      "title": "特殊前缀",
+      "items": [
+        {"keys": "@路径", "desc": "在提示中引用文件/目录,Claude 会读其内容"},
+        {"keys": "/", "desc": "空行时键入,打开斜杠命令菜单"},
+        {"keys": "!命令", "desc": "在行首,执行 shell 命令并把结果带入对话"},
+        {"keys": "#内容", "desc": "记录笔记/事实到对话中"}
+      ]
+    },
+    {
+      "title": "斜杠命令 — 会话",
+      "items": [
+        {"keys": "/help", "desc": "列出所有可用命令"},
+        {"keys": "/init", "desc": "扫描代码库,生成 CLAUDE.md"},
+        {"keys": "/clear", "desc": "清空对话历史(保留项目记忆)"},
+        {"keys": "/compact", "desc": "压缩对话以释放上下文空间"},
+        {"keys": "/btw", "desc": "插入旁问,不影响主对话上下文"},
+        {"keys": "/rewind", "desc": "回退对话或代码到某个检查点"},
+        {"keys": "/resume", "desc": "继续上一个会话"},
+        {"keys": "/exit", "desc": "退出 CLI"}
+      ]
+    },
+    {
+      "title": "斜杠命令 — 配置/状态",
+      "items": [
+        {"keys": "/model", "desc": "查看或切换当前模型"},
+        {"keys": "/effort", "desc": "调整 Opus 思考努力度(如 xhigh)"},
+        {"keys": "/cost", "desc": "显示本次会话 token 用量与花费"},
+        {"keys": "/usage", "desc": "查看套餐限额与速率状态"},
+        {"keys": "/context", "desc": "可视化当前上下文窗口内容"},
+        {"keys": "/memory", "desc": "查看/编辑当前生效的 CLAUDE.md"},
+        {"keys": "/add-dir", "desc": "本会话授权访问额外目录"},
+        {"keys": "/permissions", "desc": "查看/修改工具批准规则"},
+        {"keys": "/config", "desc": "打开配置(主题、默认值、编辑器模式)"},
+        {"keys": "/keybindings", "desc": "创建/编辑 ~/.claude/keybindings.json"},
+        {"keys": "/status", "desc": "显示账号/模型/目录/版本信息"},
+        {"keys": "/doctor", "desc": "诊断安装与环境问题"},
+        {"keys": "/login", "desc": "登录账号"},
+        {"keys": "/logout", "desc": "退出账号"}
+      ]
+    },
+    {
+      "title": "斜杠命令 — 操作/扩展",
+      "items": [
+        {"keys": "/plan", "desc": "进入计划模式(可附任务描述)"},
+        {"keys": "/diff", "desc": "查看未提交/每轮代码差异"},
+        {"keys": "/copy", "desc": "复制上一条响应或代码块"},
+        {"keys": "/export", "desc": "导出会话到文件或剪贴板"},
+        {"keys": "/mcp", "desc": "管理 MCP 服务器连接"},
+        {"keys": "/agents", "desc": "列出/创建/编辑 subagents"},
+        {"keys": "/hooks", "desc": "查看 hook 配置"},
+        {"keys": "/skills", "desc": "列出当前可用 skills"},
+        {"keys": "/simplify", "desc": "审查最近改动并修复质量/重用问题"},
+        {"keys": "/loop", "desc": "按节奏迭代任务"},
+        {"keys": "/debug", "desc": "进入调试 skill"},
+        {"keys": "/batch", "desc": "并行处理批量任务"},
+        {"keys": "/vim", "desc": "启用 vim 输入模式"},
+        {"keys": "/feedback", "desc": "向 Anthropic 反馈问题"}
+      ]
+    },
+    {
+      "title": "Claude 桌面 App",
+      "items": [
+        {"keys": "Ctrl+Alt+Space", "desc": "Windows: 全局快速访问框(可在设置中改)"},
+        {"keys": "双击 Option", "desc": "Mac: 快速访问框"},
+        {"keys": "Option+Space", "desc": "Mac: 备选快速访问"},
+        {"keys": "Caps Lock", "desc": "Mac: 开始/停止语音听写(默认关闭)"}
+      ]
+    },
+    {
+      "title": "本小工具",
+      "items": [
+        {"keys": "Ctrl+Alt+H", "desc": "显示/隐藏本窗口"},
+        {"keys": "鼠标拖拽", "desc": "移动窗口;松开时若靠近边缘则自动吸附"},
+        {"keys": "右键托盘", "desc": "Show / Hide / 开机自启 / 退出"}
+      ]
+    }
+  ]
+}
